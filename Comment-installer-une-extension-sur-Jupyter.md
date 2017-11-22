@@ -11,12 +11,12 @@ Anaconda va vous installer tout les ressources pour pouvoir lancer jupyter via l
 1 - git clone 
 2 - importer le module dans jupyter
 
-`import notebook.nbextensions`
-`notebook.nbextensions.install_nbextension('/Users/mac/Desktop/sageDragon/jupyter-dragon/jupyterdragon.js', user=True)`
+1. import notebook.nbextensions
+1. notebook.nbextensions.install_nbextension('/Users/mac/Desktop/sageDragon/jupyter-dragon/jupyterdragon.js', user=True)
 
 3 - lire l'extension 
 
-`%%javascript`
-`Jupyter.utils.load_extensions('jupyterDragon')`
+1. %%javascript
+1. Jupyter.utils.load_extensions('jupyterDragon')
 
 4 - utiliser le bouton jupyterDragon pour exciter vos cellules
