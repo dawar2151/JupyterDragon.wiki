@@ -25,17 +25,17 @@ pour ajouter une méthode qui simplify les formules sympy il suffit d'utiliser l
 
 Qui fait appel a une méthode getVar qui Créé les variables inséré dans l'input:
 
-`1. var create_var = function (){`
-`1.         var cell = arguments[0];`
-`1.         var text = cell.get_text();`
-`1.         var valide_function_to_factor = /([^a-zA-Z])/g;`
-`1.         var resultat = text.replace(valide_function_to_factor, "").split('');`
-`1.         console.log('hello'+resultat);    `
-`1.         for (var iter = 0; iter < resultat.length; iter++) `
-`1.         {`
-`1.             var new_var = resultat[iter] + "=var('"+resultat[iter]+"')";`
+var create_var = function (){
+        var cell = arguments[0];
+        var text = cell.get_text();
+        var valide_function_to_factor = /([^a-zA-Z])/g;
+        var resultat = text.replace(valide_function_to_factor, "").split('');
+        console.log('hello'+resultat);    
+        for (var iter = 0; iter < resultat.length; iter++) 
+        {
+            var new_var = resultat[iter] + "=var('"+resultat[iter]+"')";
 
-`1.             Jupyter.notebook.kernel.execute(new_var);`
-`1.         }`
-`1.         return resultat;`
-`1.     };`
+            Jupyter.notebook.kernel.execute(new_var);
+        }
+        return resultat;
+    };
