@@ -16,3 +16,5 @@ Afin de créer un nouveau bouton jupyter, vous devez tout ajouter le code suivan
 
         `var full_action_name = Jupyter.actions.register(action, action_name, prefix); // returns 'my_extension:show-alert'`
         `Jupyter.toolbar.add_buttons_group([full_action_name]);`
+
+
