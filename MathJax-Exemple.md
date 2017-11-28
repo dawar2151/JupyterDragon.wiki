@@ -1,4 +1,4 @@
-### Pour (x−2)(x−1)
+### Pour Symplify(x−2)(x−1) pour manipuler cette formule MathJax a mis en place plus que deux format de présentation de Latex:
 ##  MathJax HTML Formats:
 `<math xmlns="http://www.w3.org/1998/Math/MathML" display="block">`
   `<mrow>`
