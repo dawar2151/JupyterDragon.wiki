@@ -1,3 +1,3 @@
-### Plus information ### 
+### Plus d'information ### 
 
 > zouhirtaousy@gmail.com
