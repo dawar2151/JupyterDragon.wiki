@@ -2,7 +2,7 @@ Ceci décrit les étapes de base pour écrire une extension JavaScript pour le f
 
 **La structure d'une extension front-end**
 
-Une extension front-end est un fichier JavaScript qui définit un module AMD qui expose au moins une fonction appelée load_ipython_extension, qui ne prend aucun argument. Nous n'entrerons pas dans les détails de la définition de chacun de ces termes, mais voici le code minimal requis pour une extension de travail:
+Une extension front-end est un fichier JavaScript qui définit un module AMD qui expose au moins une fonction appelée load_ipython_extension, qui ne prend aucun argument. Nous n'entrerons pas dans les détails de la définition de chacun de ces termes, mais voici le code minimal requis pour une extension:
 
 `// file my_extension/main.js
 
