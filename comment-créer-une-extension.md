@@ -44,3 +44,5 @@ Vous pouvez accéder aux instances actuelles des différents composants du bloc-
 Vous pouvez installer votre nbextension avec la commande:
 
 `jupyter nbextension install path/to/my_extension/ [--user|--sys-prefix]`
+
+Pour Plus de detail voir [jupyter-notebook-docs](http://jupyter-notebook.readthedocs.io/en/latest/index.html)
