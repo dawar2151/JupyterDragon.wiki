@@ -39,7 +39,7 @@ define([
     };
 });`
 
-`Installation et activation d'extensions`
+## Installation et activation d'extensions
 
 Vous pouvez installer votre nbextension avec la commande:
 
