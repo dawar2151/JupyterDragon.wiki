@@ -1,4 +1,4 @@
-Ceci décrit les étapes de base pour écrire une extension JavaScript pour le front-end de  Jupyter. Cela vous permet de personnaliser le comportement des différentes pages telles que le tableau de bord, le bloc-notes ou l'éditeur de texte.
+Ceci décrit les étapes de base pour écrire une extension JavaScript pour le front-end de  Jupyter. Cela vous permet de personnaliser le comportement des différentes pages telles que le tableau de bord, le notebook  ou l'éditeur de texte.
 
 **La structure d'une extension front-end**
 
